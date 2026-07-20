@@ -1,8 +1,8 @@
 <section id="around" class="py-16 bg-white">
 
-    <div class="max-w-[1180px] mx-auto px-6 lg:px-8">
+    <div class="max-w-[1180px] mx-auto px-6 lg:px-8">   
 
-        <div class="grid lg:grid-cols-12 gap-16 items-start">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-20 items-center">
 
             <!-- ================================= -->
             <!-- LEFT CONTENT -->
@@ -113,11 +113,11 @@
 
         </div>
 
-        <div class="p-6">
+        <div class="p-8 lg:p-9">
 
             <div class="flex items-center justify-between">
 
-                <h3 class="text-xl font-semibold">
+                <h3 class="text-2xl font-bold leading-tight">
 
                     Grojogan Sewu
 
@@ -131,7 +131,7 @@
 
             </div>
 
-            <p class="text-gray-500 mt-3 leading-7">
+            <p class="mt-5 text-[15px] leading-8 text-gray-500">
 
                 Air terjun paling terkenal di Tawangmangu dengan
                 suasana alam yang sejuk dan menyegarkan.
@@ -140,7 +140,7 @@
 
             <a href="#"
 
-                class="inline-flex items-center gap-2 text-[#01633C] font-semibold mt-6 group">
+                class="inline-flex items-center gap-2 text-[#01633C] font-semibold mt-8 group">
 
                 View Location
 
@@ -183,11 +183,11 @@
 
         </div>
 
-        <div class="p-6">
+        <div class="p-8 lg:p-9">
 
             <div class="flex items-center justify-between">
 
-                <h3 class="text-xl font-semibold">
+                <h3 class="text-2xl font-bold leading-tight">
 
                     Candi Sukuh
 
@@ -201,7 +201,7 @@
 
             </div>
 
-            <p class="text-gray-500 mt-3 leading-7">
+            <p class="mt-5 text-[15px] leading-8 text-gray-500">
 
                 Candi bersejarah dengan arsitektur unik
                 yang menjadi salah satu ikon wisata Karanganyar.
@@ -210,7 +210,7 @@
 
             <a href="#"
 
-                class="inline-flex items-center gap-2 text-[#01633C] font-semibold mt-6 group">
+                class="inline-flex items-center gap-2 text-[#01633C] font-semibold mt-8 group">
 
                 View Location
 
@@ -253,11 +253,11 @@
 
         </div>
 
-        <div class="p-6">
+        <div class="p-8 lg:p-9">
 
             <div class="flex items-center justify-between">
 
-                <h3 class="text-xl font-semibold">
+                <h3 class="text-2xl font-bold leading-tight">
 
                     Bukit Mongkrang
 
@@ -271,7 +271,7 @@
 
             </div>
 
-            <p class="text-gray-500 mt-3 leading-7">
+            <p class="mt-5 text-[15px] leading-8 text-gray-500">
 
                 Destinasi favorit untuk menikmati sunrise
                 dengan panorama pegunungan yang memukau.
@@ -280,7 +280,7 @@
 
             <a href="#"
 
-                class="inline-flex items-center gap-2 text-[#01633C] font-semibold mt-6 group">
+                class="inline-flex items-center gap-2 text-[#01633C] font-semibold mt-8 group">
 
                 View Location
 
@@ -323,11 +323,11 @@
 
         </div>
 
-        <div class="p-6">
+        <div class="p-8 lg:p-9">
 
             <div class="flex items-center justify-between">
 
-                <h3 class="text-xl font-semibold">
+                <h3 class="text-2xl font-bold leading-tight">
 
                     Sakura Hills
 
@@ -341,14 +341,14 @@
 
             </div>
 
-            <p class="text-gray-500 mt-3 leading-7">
+            <p class="mt-5 text-[15px] leading-8 text-gray-500">
 
                 Destinasi bernuansa Jepang dengan spot foto menarik
                 serta panorama pegunungan yang indah.
 
             </p>
 
-            <a href="#" class="inline-flex items-center gap-2 text-[#01633C] font-semibold mt-6 group">
+            <a href="#" class="inline-flex items-center gap-2 text-[#01633C] font-semibold mt-8 group">
 
                 View Location
 
@@ -391,11 +391,11 @@
 
         </div>
 
-        <div class="p-6">
+        <div class="p-8 lg:p-9">
 
             <div class="flex items-center justify-between">
 
-                <h3 class="text-xl font-semibold">
+                <h3 class="text-2xl font-bold leading-tight">
 
                     Air Terjun Jumog
 
@@ -409,14 +409,14 @@
 
             </div>
 
-            <p class="text-gray-500 mt-3 leading-7">
+            <p class="mt-5 text-[15px] leading-8 text-gray-500">
 
                 Air terjun yang terkenal dengan suasana alami,
                 udara segar, dan aliran air yang jernih.
 
             </p>
 
-            <a href="#" class="inline-flex items-center gap-2 text-[#01633C] font-semibold mt-6 group">
+            <a href="#" class="inline-flex items-center gap-2 text-[#01633C] font-semibold mt-8 group">
 
                 View Location
 
@@ -459,11 +459,11 @@
 
         </div>
 
-        <div class="p-6">
+        <div class="p-8 lg:p-9">
 
             <div class="flex items-center justify-between">
 
-                <h3 class="text-xl font-semibold">
+                <h3 class="text-2xl font-bold leading-tight">>
 
                     Kemuning Sky Hills
 
@@ -477,14 +477,14 @@
 
             </div>
 
-            <p class="text-gray-500 mt-3 leading-7">
+            <p class="mt-5 text-[15px] leading-8 text-gray-500">
 
                 Menawarkan jembatan kaca, panorama kebun teh,
                 dan pemandangan alam yang memukau.
 
             </p>
 
-            <a href="#" class="inline-flex items-center gap-2 text-[#01633C] font-semibold mt-6 group">
+            <a href="#" class="inline-flex items-center gap-2 text-[#01633C] font-semibold mt-8 group">
 
                 View Location
 

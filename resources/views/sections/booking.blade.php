@@ -1,10 +1,10 @@
-<section class="relative z-30 -mt-14">
+<section class="relative z-30 mt-8 lg:-mt-14">
 
     <div class="max-w-[1180px] mx-auto px-6 lg:px-8">
 
         <div class="bg-white rounded-2xl shadow-2xl p-3">
 
-            <div class="grid grid-cols-4 gap-3 items-center">
+            <div class="grid grid-cols-1 lg:grid-cols-4 gap-3 items-center">
 
                 <!-- Check In -->
                 <div
@@ -69,13 +69,15 @@
 
                 <!-- Button -->
                 <button
-                    class="h-full bg-[#01633C] hover:bg-[#014F31]
-                           text-white rounded-xl px-6
-                           font-semibold
-                           transition-all duration-300
-                           hover:-translate-y-1
-                           hover:shadow-xl
-                           flex items-center justify-center gap-2">
+           class="w-full lg:h-full
+           py-4 lg:py-0
+           bg-[#01633C] hover:bg-[#014F31]
+           text-white rounded-xl px-6
+           font-semibold
+           transition-all duration-300
+           hover:-translate-y-1
+           hover:shadow-xl
+           flex items-center justify-center gap-2">>
 
                     Booking Now
 

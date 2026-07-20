@@ -218,59 +218,50 @@
 
         <!-- Statistics -->
         <div
-        data-aos="fade-up"
-        data-aos-delay="700"
-        class="grid grid-cols-3 text-center mt-12">
+data-aos="fade-up"
+data-aos-delay="700"
+class="grid grid-cols-1 sm:grid-cols-3 gap-8 text-center mt-12">
 
-            <div>
+    <!-- Item 1 -->
+    <div class="py-4 border-b sm:border-b-0 sm:border-r border-gray-200">
 
-                <h3 class="text-6xl font-bold transition duration-300 hover:text-[#01633C]">
+        <h3 class="text-5xl lg:text-6xl font-bold transition duration-300 hover:text-[#01633C]">
+            4.9
+        </h3>
 
-                    4.9
+        <p class="text-gray-500 mt-2">
+            Guest Rating
+        </p>
 
-                </h3>
+    </div>
 
-                <p class="text-gray-500 mt-2">
+    <!-- Item 2 -->
+    <div class="py-4 border-b sm:border-b-0 sm:border-r border-gray-200">
 
-                    Guest Rating
+        <h3 class="text-5xl lg:text-6xl font-bold">
+            100+
+        </h3>
 
-                </p>
+        <p class="text-gray-500 mt-2">
+            Happy Guests
+        </p>
 
-            </div>
+    </div>
 
-            <div>
+    <!-- Item 3 -->
+    <div class="py-4">
 
-                <h3 class="text-6xl font-bold">
+        <h3 class="text-5xl lg:text-6xl font-bold">
+            98%
+        </h3>
 
-                    100+
+        <p class="text-gray-500 mt-2">
+            Would Recommend
+        </p>
 
-                </h3>
+    </div>
 
-                <p class="text-gray-500 mt-2">
-
-                    Happy Guests
-
-                </p>
-
-            </div>
-
-            <div>
-
-                <h3 class="text-6xl font-bold">
-
-                    98%
-
-                </h3>
-
-                <p class="text-gray-500 mt-2">
-
-                    Would Recommend
-
-                </p>
-
-            </div>
-
-        </div>
+</div>
 
     </div>
 

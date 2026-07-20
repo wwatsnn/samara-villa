@@ -11,7 +11,54 @@
 }
 
 @import "tailwindcss";
+
 html {
     scroll-behavior: smooth;
 }
+
 @import "@fortawesome/fontawesome-free/css/all.min.css";
+
+/* ===== MOBILE DROPDOWN MENU ===== */
+#mobile-menu {
+    transform-origin: top center;
+    transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1), 
+                opacity 0.3s ease;
+}
+
+#mobile-menu:not(.hidden) {
+    display: block !important;
+}
+
+/* Hover efek untuk mobile links */
+.mobile-link {
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.mobile-link:hover {
+    padding-left: 20px !important;
+}
+
+/* Active state untuk mobile links */
+.mobile-link:active {
+    transform: scale(0.98);
+}
+
+/* Scrollbar styling untuk mobile menu jika terlalu panjang */
+#mobile-menu .max-w-7xl {
+    max-height: 70vh;
+    overflow-y: auto;
+}
+
+#mobile-menu .max-w-7xl::-webkit-scrollbar {
+    width: 3px;
+}
+
+#mobile-menu .max-w-7xl::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+#mobile-menu .max-w-7xl::-webkit-scrollbar-thumb {
+    background: #01633C;
+    border-radius: 10px;
+}
